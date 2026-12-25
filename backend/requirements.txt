@@ -1,5 +1,5 @@
 pytest
-Django==5.2.20
+Django==6.1.4
 fastapi
 uvicorn
 httpx
